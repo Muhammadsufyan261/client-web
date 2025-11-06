@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://www.gstatic.com/firebasejs/7.17.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/7.17.2/firebase-database.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<title>Sign Up - S.F MOBILE</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">S.F Mobile Accessories</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="s.s/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/s.s/products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="/s.s/about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/s.s/contact.html">Contact</a></li>
+          <li class="nav-item ms-3">
+            <a class="btn btn-outline-primary position-relative" href="/s.s/cart.html">
+              <i class="fa fa-shopping-cart"></i>
+              <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+            </a>
+          </li>
+           <li class="nav-item"><a class="nav-link" href="/signup.html" style="color:rgb(12, 11, 11);margin-right:12px">Sign Up</a></li>
+           <li class="nav-item"><a class="nav-link" href="/login.html" style="color:rgb(5, 5, 95)">Login</a></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<div id="header-welcome" style="text-align:center;padding:6px;background:#eaf6ff;color:#063d64;font-weight:600"></div>
+
+<main style="max-width:800px;margin:30px auto;padding:15px">
+  <h2>Create Account</h2>
+  <form id="signupForm" enctype="multipart/form-data">
+    <label>Full name</label><br>
+    <input type="text" name="name" placeholder="Full name"><br>
+    <label>Email</label><br>
+    <input type="email" name="email" placeholder="Email"><br>
+    <label>Password</label><br>
+    <input type="password" name="password" placeholder="Password"><br>
+    <label>Profile picture (optional)</label><br>
+    <input type="file" name="profilePic" accept="image/*"><br><br>
+    <button type="submit">Sign Up</button>
+  </form>
+  <p>or</p>
+  <button class="google-signin">Sign up with Google</button>
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</main>
+<footer style="text-align:center;padding:20px">© 2025 S.F MOBILE Acessories</footer>
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/auth.js"></script>
+</body></html>

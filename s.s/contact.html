@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — S.F Mobile Accessories</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">S.F Mobile Accessories</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="/s.s/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="/signup.html" style="color:rgb(12, 11, 11);margin-right:12px">Sign Up</a></li>
+           <li class="nav-item"><a class="nav-link" href="/login.html" style="color:rgb(5, 5, 95)">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h2 class="h4">Contact Us</h2>
+    <p class="text-muted">Message us on WhatsApp or use the form below.</p>
+
+    <div class="row">
+      <div class="col-md-6">
+        <form id="contactForm" onsubmit="return false;">
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input class="form-control" id="cname" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone / WhatsApp</label>
+            <input class="form-control" id="cphone" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" id="cmsg" rows="4" required></textarea>
+          </div>
+          <button class="btn btn-primary" id="contactSend">Send via WhatsApp</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <h6>Store</h6>
+        <p class="text-muted mb-1">Call / WhatsApp: <a href="tel:+923482217045">+92 348 2217045</a></p>
+        <p class="text-muted">Address: Your city, Pakistan</p>
+        <div class="mt-3">
+          <a href="https://wa.me/923482217045" class="btn btn-success"><i class="fa fa-whatsapp me-2"></i>Message on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-white py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="text-muted">© <span id="year5"></span> S.F Mobile Accessories</div>
+      <div>
+        <a href="https://wa.me/923482217045" class="me-3 text-decoration-none">WhatsApp Support</a>
+        <a href="#" class="text-decoration-none">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
